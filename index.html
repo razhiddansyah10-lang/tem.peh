@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>tem.peh – Oleh-Oleh Khas Jakarta</title>
+  <meta name="description" content="tem.peh, camilan keripik tempe oleh-oleh khas Jakarta. Yakin sama? #CobainAjeDulu">
+  <meta property="og:title" content="tem.peh – Oleh-Oleh Khas Jakarta">
+  <meta property="og:description" content="Renyahnya bikin nagih, cita rasa lokal yang selalu dirindukan. Yakin sama? #CobainAjeDulu">
+  <meta property="og:image" content="images/hero.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23fce097'/%3E%3Ctext x='32' y='44' font-size='38' font-family='Georgia,serif' font-weight='700' text-anchor='middle' fill='%231d1a16'%3Et%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=EB+Garamond:ital,wght@0,400;0,500;0,700;1,400&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <a class="logo" href="#home">tem.peh</a>
+    <nav class="nav" aria-label="Menu utama">
+      <a href="#home" class="active">Home</a>
+      <a href="#profil">Profil</a>
+      <a href="#product">Product</a>
+      <a href="#contact">Contact</a>
+      <a href="#gallery">Gallery</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ================= HOME / HERO ================= -->
+    <section class="hero" id="home">
+      <span class="hero-disc" aria-hidden="true"></span>
+      <span class="hero-dots" aria-hidden="true"></span>
+      <span class="hero-ring" aria-hidden="true"></span>
+
+      <img class="hero-image" src="images/tempeee.png" width="1800" height="1108"
+           alt="Aneka kemasan keripik tempe tem.peh tersusun melingkar di atas latar kuning">
+
+      <div class="hero-text">
+        <h1>
+          <span class="line"><span>yakin sama</span></span><span class="qmark" aria-hidden="true">?</span>
+        </h1>
+        <p class="line"><span>#cobainajedulu</span></p>
+      </div>
+    </section>
+
+    <!-- ================= MARQUEE ================= -->
+    <div class="marquee" role="region" aria-label="Slogan tem.peh">
+      <div class="marquee-track">
+        <ul class="marquee-group">
+          <li>yakin sama?</li>
+          <li>#cobainajedulu</li>
+          <li>oleh-oleh khas Jakarta</li>
+          <li>renyahnya bikin nagih</li>
+          <li>cita rasa lokal yang selalu dirindukan</li>
+        </ul>
+        <ul class="marquee-group" aria-hidden="true">
+          <li>yakin sama?</li>
+          <li>#cobainajedulu</li>
+          <li>oleh-oleh khas Jakarta</li>
+          <li>renyahnya bikin nagih</li>
+          <li>cita rasa lokal yang selalu dirindukan</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ================= PRODUCT ================= -->
+    <section class="product" id="product">
+      <h2 class="sr-only">Oleh Oleh Khas Jakarta</h2>
+
+      <!-- Satu gambar utuh (judul, 4 produk, harga). File: images/produk-tempe.jpg -->
+      <div class="product-banner">
+        <img src="images/produk tempe.png" width="2400" height="770"
+             alt="Oleh-oleh khas Jakarta: Keripik Tempe Original, Pedas, Daun Jeruk, dan Mix, masing-masing Rp 18.000">
+      </div>
+
+      <!-- LINK SHOPEE (tombol "Shop semua produk") -->
+      <!-- Ganti USERNAME_SHOPEE dengan username toko Shopee kamu -->
+      <a class="btn-dark" href="https://shopee.co.id/USERNAME_SHOPEE" target="_blank" rel="noopener">SHOP SEMUA PRODUK</a>
+    </section>
+
+    <!-- ================= PROFIL ================= -->
+    <section class="profil" id="profil">
+      <h2>tem.peh</h2>
+      <div class="profil-text">
+        <p>tem.peh – Oleh-Oleh Khas Jakarta<br>Yakin Sama? #CobainAjeDulu</p>
+        <p>Tem.peh merupakan brand UMKM yang menghadirkan camilan keripik tempe dengan cita rasa khas Indonesia yang cocok dinikmati kapan saja.</p>
+        <p>Mengusung konsep oleh-oleh khas Jakarta, tem.peh hadir untuk memperkenalkan camilan tradisional dengan sentuhan modern yang unik, praktis, dan kekinian.</p>
+        <p>Dibuat dengan bahan pilihan dan diolah hingga menghasilkan tekstur yang renyah serta rasa gurih yang menggugah selera. Setiap kemasan tem.peh menghadirkan pengalaman menikmati camilan lokal yang sederhana, tetapi tetap istimewa.</p>
+        <p>Tidak hanya cocok sebagai teman bersantai, tem.peh juga menjadi pilihan buah tangan untuk keluarga, sahabat, maupun kerabat.</p>
+        <p>Tem.peh, renyahnya bikin nagih, cita rasa lokal yang selalu dirindukan!</p>
+      </div>
+    </section>
+
+    <!-- ================= GALLERY ================= -->
+    <section class="gallery" id="gallery" role="img" aria-label="Keripik tempe tem.peh dalam mangkuk kayu"></section>
+
+    <!-- ================= CONTACT ================= -->
+    <!-- Latar: images/contact-bg.jpg (opsional). Kalau tidak ada, otomatis memakai gallery.jpg -->
+    <section class="contact" id="contact" style="background-image: url('images/tempe trasparan.png'); background-size: cover; background-position: center;">
+      <div class="contact-inner">
+        <h2>Contact Us</h2>
+        <div class="contact-buttons">
+
+          <!-- LINK WHATSAPP -->
+          <!-- Ganti 628xxxxxxxxxx dengan nomor WA kamu: awali 62 (tanpa 0 dan tanpa +), contoh 6281234567890 -->
+          <!-- Opsional pesan otomatis: tambahkan ?text=Halo%20tem.peh di akhir link -->
+          <a class="btn-yellow" href="https://wa.me/6283178173500" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.3 18.8L4 20z"/><path d="M9.2 8.6c.3 2.6 2.6 5 5.2 5.4l1.1-1.2-1.9-1-.9.7c-.9-.4-1.8-1.3-2.2-2.2l.7-.9-1-1.9-1 1.1z"/></svg>
+            WhatsApp
+          </a>
+
+          <!-- LINK SHOPEE -->
+          <!-- Ganti USERNAME_SHOPEE dengan username toko Shopee kamu -->
+          <a class="btn-yellow" href="https://shopee.co.id/USERNAME_SHOPEE" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 11V7a3 3 0 0 1 6 0v4"/></svg>
+            Shopee
+          </a>
+
+          <!-- LINK INSTAGRAM -->
+          <!-- Ganti USERNAME_INSTAGRAM dengan username IG kamu (tanpa @) -->
+          <a class="btn-yellow" href="https://www.instagram.com/tem.peh_?evlk=MWw4MnRiYTljanZoeQ==" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="17" cy="7" r="0.6"/></svg>
+            Instagram
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 tem.peh – Oleh-Oleh Khas Jakarta</p>
+  </footer>
+
+  <script>
+    // Menandai menu yang aktif sesuai bagian halaman yang sedang dilihat
+    (function () {
+      var links = document.querySelectorAll('.nav a');
+      var map = {};
+      links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+      if (!('IntersectionObserver' in window)) return;
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting && map[e.target.id]) {
+            links.forEach(function (a) { a.classList.remove('active'); });
+            map[e.target.id].classList.add('active');
+          }
+        });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      Object.keys(map).forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) io.observe(el);
+      });
+    })();
+
+    // Di HP: gambar produk dibuka di bagian tengah (judul terlihat), sisanya bisa digeser
+    (function () {
+      var b = document.querySelector('.product-banner');
+      if (b) b.scrollLeft = (b.scrollWidth - b.clientWidth) / 2;
+    })();
+  </script>
+</body>
+</html>
